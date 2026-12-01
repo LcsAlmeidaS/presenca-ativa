@@ -1,0 +1,26 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# App gerado por scripts/montar.sh
+dist/
+
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Editores e configurações locais
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Segredos e certificados
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
